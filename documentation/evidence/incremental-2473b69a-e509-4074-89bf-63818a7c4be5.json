@@ -1,0 +1,48 @@
+{
+  "execution_id": "2473b69a-e509-4074-89bf-63818a7c4be5",
+  "mode": "incremental",
+  "simulated": false,
+  "source_database": "WideWorldImporters",
+  "warehouse_database": "SalesAnalytics",
+  "watermark_before": "2026-11-15 23:43:34.962745",
+  "window_start": "2026-11-13 23:43:34.962745",
+  "window_end": "2026-11-16 00:05:38.071667",
+  "raw_counts": {
+    "Invoices": 0,
+    "InvoiceLines": 0,
+    "Customers": 663,
+    "CustomerCategories": 8,
+    "StockItems": 227
+  },
+  "source_delta": {
+    "rows": 0,
+    "sales": "0.00"
+  },
+  "raw_delta": {
+    "rows": 0,
+    "sales": "0.00"
+  },
+  "clean_delta": {
+    "rows": 0,
+    "sales": "0.00"
+  },
+  "quarantine": {
+    "rows": 0,
+    "sales": "0.00"
+  },
+  "status": "SUCCEEDED",
+  "inserted": 0,
+  "updated": 0,
+  "actions": {},
+  "dw": {
+    "rows": 228265,
+    "sales": "172261341.20"
+  },
+  "watermark_after": "2026-11-16 00:05:38.071667",
+  "notification": {
+    "task_id": "E6BC4278-973A-4991-A12D-26558A4CDFD2",
+    "status": "SUCCEEDED",
+    "outcome": "CLEAR",
+    "drop_percent": "5.452045405541481042605493367"
+  }
+}

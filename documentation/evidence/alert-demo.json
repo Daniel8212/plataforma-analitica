@@ -15,7 +15,7 @@
     "simulation_note": "Valor evaluado sintético, 35 % por debajo de la referencia real; no representa ventas del DW."
   },
   "processing": {
-    "task_id": "F4F8F83D-C4B6-4E31-80AA-6F3E5169826D",
+    "task_id": "A9D4B1D8-84C7-4CFF-BE7F-805AEF88B030",
     "status": "SUCCEEDED",
     "outcome": "TRIGGERED",
     "drop_percent": "35.00"

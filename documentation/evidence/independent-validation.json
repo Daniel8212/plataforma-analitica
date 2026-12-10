@@ -31,6 +31,6 @@
       "units": 8950628
     }
   ],
-  "kpi_query_including_connection_ms": 95.48,
+  "kpi_query_including_connection_ms": 260.83,
   "scope": "Carga inicial completa, sin rechazos. La consulta fuente usa cantidad por precio; raw usa importe menos impuesto."
 }
